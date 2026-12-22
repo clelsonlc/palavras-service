@@ -1,5 +1,3 @@
-Glossolália
-Xenoglossia
 Acrónimo, Acrônimo
 Adiáforo
 Admoestar
@@ -15,6 +13,7 @@ Apático
 Arrivismo
 Atalaia
 Axioma
+Beócio
 Bravata
 Bulverismo
 Cacofonia
@@ -26,6 +25,7 @@ Desidioso
 Digressão
 Dilema
 Dissonância Cognitiva
+Egrégora
 Elucubração
 Empatia
 Empáfia
@@ -34,13 +34,18 @@ Epifania
 Erística
 Escarnecer
 Esparmacete
+Estoico
 Eufemismo
 Falácia
 Fanfarrão
+Fideísmo
 Fungível
 Genuflexório
+Glossolália
 Hegemonia
+Hibristofilia
 Homúnculo
+Idempotente
 Ilação
 Impropério
 Indutivo
@@ -66,9 +71,11 @@ Panaceia
 Parafilia
 Pareidolia
 Patacoada
+Patranha
 Pernicioso
 Pernóstico
 Perspicaz
+Perversão
 Platitude
 Polissemia
 Positivismo
@@ -76,9 +83,12 @@ Pragmatismo
 Premissa
 Proselitismo
 Proverbial
+Proxeneta
+Prócere
 Pustema
 Pífio
 Remedar
+Récua
 Sandice
 Silogismo
 Sofisma
@@ -88,26 +98,12 @@ Solilóquio
 Sublevar
 Tautologia
 Tergiversar
+Tirocínio
 Trabuco
 Trepanação
 Ululante
 Vilipendiar
+Xenoglossia
+Xibolete, Chibolete
 Égide
 Íntegro
-Idempotente
-Genuflexório
-Perversão
-Prócere
-Remedar
-Patranha
-Hibristofilia
-Proxeneta
-Fideísmo
-Admoestar
-Beócio
-Récua
-Hibristofilia
-Egrégora
-Tirocínio
-Xibolete, Chibolete
-Chibolete, Xibolete
