@@ -64,4 +64,8 @@ public class PalavraService {
         int indice = ThreadLocalRandom.current().nextInt(palavras.size());
         return palavras.get(indice);
     }
+
+    public int getTotalPalavras() {
+        return palavras == null ? 0 : palavras.size();
+    }
 }
