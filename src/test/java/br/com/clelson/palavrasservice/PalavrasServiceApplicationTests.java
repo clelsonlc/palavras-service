@@ -1,13 +1,11 @@
-package br.com.clelson.palavras_service;
+package br.com.clelson.palavrasservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
 class PalavrasServiceApplicationTests {
-
 	@Test
 	void contextLoads() {
 	}
-
 }
