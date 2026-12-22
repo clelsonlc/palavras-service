@@ -43,9 +43,8 @@ public class PalavraService {
     public void carregarPalavras() throws IOException {
         ClassPathResource resource = new ClassPathResource(nomeArquivo);
 
-        if (!resource.exists()) {
+        if (!resource.exists())
             throw new FileNotFoundException("Arquivo de palavras não encontrado no classpath: " + nomeArquivo);
-        }
 
         // Decodifica os bytes do arquivo usando o charset configurado (ex: ISO-8859-1)
         // para que as Strings na memória já fiquem prontas para serialização em UTF-8.
@@ -60,9 +59,8 @@ public class PalavraService {
     }
 
     public String sortearPalavra() {
-        if (palavras == null || palavras.isEmpty()) {
+        if (palavras == null || palavras.isEmpty())
             throw new IllegalStateException("Nenhuma palavra disponível para sorteio.");
-        }
         int indice = ThreadLocalRandom.current().nextInt(palavras.size());
         return palavras.get(indice);
     }
